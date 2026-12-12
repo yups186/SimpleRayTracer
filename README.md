@@ -3,6 +3,9 @@ Implementation of the book "Ray Tracing in one weekend" where we create a simple
 
 
 
+
+
+
 # Chapter 1: 
 
 - Write RGB data to the screen using the .ppm file format
@@ -11,3 +14,12 @@ Implementation of the book "Ray Tracing in one weekend" where we create a simple
 
   
   <img width="252" height="254" alt="image" src="https://github.com/user-attachments/assets/e914e3b3-cab6-4cb0-b150-d566f6e801ff" />
+
+
+
+
+# Chapter 2: (CURRENTLY HERE)
+
+- Create a new header file to define mathematical vector operations like vector arithmetic, normalization, taking the dot and cross product
+
+- Include the vec3.h file in the main.cpp for use
