@@ -3,7 +3,7 @@ Implementation of the book "Ray Tracing in one weekend" where we create a simple
 
 
 
-**Chapter 1: **
+# Chapter 1: 
 
 - Write RGB data to the screen using the .ppm file format
 
