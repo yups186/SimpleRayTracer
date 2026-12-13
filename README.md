@@ -22,4 +22,9 @@ Implementation of the book "Ray Tracing in one weekend" where we create a simple
 
 - Create a new header file to define mathematical vector operations like vector arithmetic, normalization, taking the dot and cross product
 
+- Use constructor overloading and member initialization to define a default constructor for a zero vector
+
+- Use constructor overloading and member initialization to define another constructor that can take 3 double arguments to pass into the vector
+
+
 - Include the vec3.h file in the main.cpp for use
